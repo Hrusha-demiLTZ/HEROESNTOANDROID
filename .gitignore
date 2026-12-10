@@ -1,0 +1,21 @@
+# Gradle caches and generated build outputs
+.gradle/
+.kotlin/
+**/build/
+
+# Machine-specific Android SDK configuration
+local.properties
+
+# IDE-local configuration
+.idea/
+*.iml
+.vscode/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Local signing credentials
+*.jks
+*.keystore
+keystore.properties
