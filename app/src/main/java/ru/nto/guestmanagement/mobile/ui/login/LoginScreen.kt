@@ -78,9 +78,10 @@ fun LoginScreen(container: AppContainer, sessionExpired: Boolean, onLoggedIn: ()
     Column(Modifier.fillMaxSize().safeDrawingPadding().imePadding().padding(24.dp), verticalArrangement = Arrangement.spacedBy(16.dp)) {
         Text("Вход", style = MaterialTheme.typography.headlineMedium)
         if (sessionExpired) Text("Сессия завершена", Modifier.testTag(TestIds.AUTH_SESSION_EXPIRED))
+        Text("Код сотрудника")
         OutlinedTextField(
             value = model.code, onValueChange = model::edit,
-            label = { Text("Код сотрудника") }, singleLine = true,
+            singleLine = true,
             enabled = !model.loading && !model.checking,
             modifier = Modifier.fillMaxWidth().testTag(TestIds.AUTH_CODE),
         )
